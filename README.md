@@ -2,7 +2,7 @@
 
 # Hi, I'm Bhavana Gunti
 
-### DevOps Engineer · Cloud · Automation · Infrastructure as Code
+### AWS DevOps Engineer · Cloud · Automation · Infrastructure as Code
 
 Building reliable CI/CD pipelines, containerized workloads, and automated cloud infrastructure.
 
@@ -26,9 +26,7 @@ Building reliable CI/CD pipelines, containerized workloads, and automated cloud 
 
 **Cloud & Operating Systems**
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
-![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 
 **Containers & Orchestration**
@@ -71,17 +69,6 @@ Building reliable CI/CD pipelines, containerized workloads, and automated cloud 
 | **Infrastructure as Code** | Repeatable, version-controlled cloud provisioning and configuration |
 | **Observability & Ops** | Metrics, dashboards, alerting, log analysis, and Linux troubleshooting |
 | **Security & Reliability** | Least-privilege IAM, secrets hygiene, and resilient deployment practices |
-
----
-
-### GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gbhavana-01&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="Bhavana's GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gbhavana-01&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
-
-</div>
 
 ---
 
