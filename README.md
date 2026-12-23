@@ -8,6 +8,7 @@ Building reliable CI/CD pipelines, containerized workloads, and automated cloud 
 
 ![Profile Views](https://komarev.com/ghpvc/?username=gbhavana-01&color=0e75b6&style=flat-square&label=Profile+Views)
 [![GitHub](https://img.shields.io/badge/GitHub-gbhavana--01-181717?style=flat-square&logo=github)](https://github.com/gbhavana-01)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bhavana_Gunti-0A66C2?style=flat-square)](https://www.linkedin.com/in/bhavana-gunti/)
 
 </div>
 
